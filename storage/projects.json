@@ -1,0 +1,10 @@
+[
+    {
+        "name": "jukebox",
+        "description": "laravel project waar je verschillende songs kan opslaan en bekijken"
+    },
+    {
+        "name": "gamecatalogue",
+        "description": "een catalogue van mijn favoriete games"
+    }
+]
